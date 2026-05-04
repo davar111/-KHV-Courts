@@ -1,0 +1,9 @@
+.next/
+node_modules/
+.playwright-mcp/
+*.log
+*.tmp
+*.temp
+basketball-*.png
+khv-*.png
+paper-current.png
